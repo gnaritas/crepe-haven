@@ -1,0 +1,118 @@
+/* Crepe Haven — Baton Rouge LA · template-v2 custom build 2026-12-09 (t_61513f6d)
+   Palette: deep plum + warm cream + caramel + berry. System fonts only, no third-party JS. */
+:root{
+  --plum:#47203f; --plum-dk:#30122a; --plum-deep:#241023;
+  --cream:#fbf4ea; --paper:#fffdf8;
+  --caramel:#c98a3d; --gold:#e0b25e; --berry:#a4374f;
+  --ink:#2c2129; --ink-soft:#6f5d68;
+  --line:#ead9cd; --radius:12px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;font-size:17px}
+h1,h2,h3,.brand{font-family:Georgia,"Times New Roman",serif}
+a{color:var(--berry)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--plum);color:#fff;padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+
+/* top bar */
+.topbar{background:var(--plum);color:#f6e9ef;border-bottom:4px solid var(--caramel)}
+.topbar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;padding-bottom:12px}
+.brand{color:#fff;text-decoration:none;font-size:1.35rem;font-weight:700;letter-spacing:.4px}
+.brand b{color:var(--gold)}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+.topnav a{color:#f3e2ea;text-decoration:none;font-size:.95rem;padding:4px 2px}
+.topnav a:hover,.topnav a:focus{color:var(--gold);text-decoration:underline}
+.topnav a.tel{background:var(--caramel);color:#2a1608;font-weight:700;padding:6px 12px;border-radius:999px}
+.topnav a.tel:hover{background:var(--gold);text-decoration:none}
+
+/* hero */
+.hero{background:linear-gradient(165deg,var(--plum-deep),var(--plum) 55%,#5a2b50);color:#fdf3f6;padding:58px 0 50px}
+.hero .wrap{max-width:820px}
+.kicker{display:inline-block;background:rgba(224,178,94,.16);border:1px solid rgba(224,178,94,.5);color:var(--gold);border-radius:999px;padding:4px 14px;font-size:.85rem;letter-spacing:.6px;text-transform:uppercase}
+.hero h1{font-size:2.5rem;line-height:1.15;margin:18px 0 14px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .lede{font-size:1.12rem;color:#f2dfe8;max-width:640px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;border-radius:999px;padding:11px 22px;font-weight:700;text-decoration:none;font-size:1rem}
+.btn-gold{background:var(--caramel);color:#2a1608}
+.btn-gold:hover{background:var(--gold)}
+.btn-ghost{border:2px solid rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold);text-decoration:none}
+.btn-berry{background:var(--berry);color:#fff}
+.btn-berry:hover{background:#8d2b41}
+
+/* new-opening strip */
+.newstrip{background:var(--berry);color:#ffeef2;text-align:center;padding:10px 16px;font-size:.98rem}
+.newstrip .star{color:var(--gold)}
+
+/* sections + cards */
+.sec{padding:46px 0}
+.sec h2{font-size:1.7rem;margin-bottom:8px}
+.sec .sub{color:var(--ink-soft);max-width:640px;margin-bottom:22px}
+.grid{display:grid;gap:16px}
+.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.card h3{font-size:1.15rem;margin:8px 0 6px}
+.card h3 a{color:var(--plum);text-decoration:none}
+.card h3 a:hover{color:var(--berry);text-decoration:underline}
+.card p{font-size:.97rem;color:var(--ink-soft)}
+.tag{display:inline-block;background:#f3e3d2;color:#7a4a17;border-radius:999px;padding:2px 10px;font-size:.78rem;letter-spacing:.5px;text-transform:uppercase}
+.tag.berry{background:#f6dfe4;color:var(--berry)}
+
+/* hours strip */
+.hours-strip{background:var(--plum);color:#f6e9ef;padding:26px 0}
+.hours-strip .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.hours-strip h2{font-size:1.35rem}
+.hours-strip p{color:#e8d2dd}
+.telbig{color:var(--gold);font-size:1.5rem;font-weight:700;text-decoration:none;font-family:Georgia,serif}
+.telbig:hover{text-decoration:underline}
+
+/* page head (interior pages) */
+.pagehead{background:linear-gradient(160deg,var(--plum-dk),var(--plum));color:#fdf3f6;padding:38px 0}
+.pagehead h1{font-size:2rem}
+.crumbs{font-size:.9rem;color:#dcbfcf;margin-bottom:8px}
+.crumbs a{color:var(--gold);text-decoration:none}
+.crumbs a:hover{text-decoration:underline}
+
+/* prose */
+.prose{max-width:760px}
+.prose p{margin-bottom:14px}
+.prose ul{margin:0 0 14px 22px}
+.prose li{margin-bottom:8px}
+
+/* contact */
+.hours{border-collapse:collapse;margin:14px 0;width:100%;max-width:420px}
+.hours th,.hours td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);font-size:.97rem}
+.hours th{color:var(--plum);font-weight:600;width:45%}
+.hours tr.closed td{color:var(--ink-soft);font-style:italic}
+.formnote{font-size:.88rem;color:var(--ink-soft);margin-top:10px}
+.contact{display:grid;gap:14px;max-width:520px}
+.contact label{display:block;font-weight:600;font-size:.95rem;margin-bottom:4px;color:var(--plum)}
+.contact input,.contact textarea{width:100%;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font:inherit;background:var(--paper)}
+.contact input:focus,.contact textarea:focus{outline:2px solid var(--caramel);border-color:var(--caramel)}
+.contact textarea{min-height:130px;resize:vertical}
+.mapbox{margin-top:18px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);height:280px;background:#eee}
+.mapbox iframe{width:100%;height:100%;border:0;display:block}
+
+/* footer */
+.footline{background:var(--plum-deep);color:#e9d6df;padding:34px 0;text-align:center}
+.footline .fname{font-family:Georgia,serif;font-size:1.25rem;color:#fff;margin-bottom:6px}
+.footline p{margin-bottom:4px;font-size:.95rem}
+.footline a{color:var(--gold);text-decoration:none}
+.footline a:hover{text-decoration:underline}
+.footline .fine{margin-top:10px;font-size:.85rem;color:#c9aab9}
+
+@media(max-width:860px){
+  .c3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .c2{grid-template-columns:minmax(0,1fr)}
+  .hero h1{font-size:2rem}
+}
+@media(max-width:560px){
+  .c3{grid-template-columns:minmax(0,1fr)}
+  .hero{padding:44px 0 38px}
+  .hero h1{font-size:1.72rem}
+  .hours-strip .wrap{justify-content:center;text-align:center}
+}

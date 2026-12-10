@@ -1,0 +1,7 @@
+{
+  "name": "crepe-haven-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Crepe Haven — 7474 Corporate Blvd Ste 105, Baton Rouge LA. Static server + Brevo contact relay (template-v2).",
+  "engines": { "node": ">=20" }
+}

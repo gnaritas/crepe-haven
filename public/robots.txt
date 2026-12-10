@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://crepe-haven-demo.up.railway.app/sitemap.xml
