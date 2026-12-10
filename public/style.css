@@ -59,6 +59,7 @@ a{color:var(--berry)}
 .card h3 a{color:var(--plum);text-decoration:none}
 .card h3 a:hover{color:var(--berry);text-decoration:underline}
 .card p{font-size:.97rem;color:var(--ink-soft)}
+.card p a,.prose a{overflow-wrap:anywhere}
 .tag{display:inline-block;background:#f3e3d2;color:#7a4a17;border-radius:999px;padding:2px 10px;font-size:.78rem;letter-spacing:.5px;text-transform:uppercase}
 .tag.berry{background:#f6dfe4;color:var(--berry)}
 
